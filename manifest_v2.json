@@ -1,0 +1,77 @@
+{
+  "item": {
+    "id": "cc.feb.darktavern",
+    "restype": "quick_app",
+    "name": "暗黑轮盘酒馆",
+    "description": "每局1000筹码、3点血。回合开始随机出卡牌、骰子或盲盒，你只能看自己的信息，然后选择普通声明、强势声明，或者加注、梭哈。对面可以相信你，也可以拍桌质疑，还能反加注。\n系统按真假结算筹码和生命，猜错的一方掉1点血；7个回合里谁先掉光3点血谁输，双方都剩1血就进最终对决，不能回血，一局定胜负。\n中间能抓对面摸鼻子、阴笑之类的破绽，也能用透视、护盾、转移、假醉这些道具搅局；每轮结算后可能触发双倍回合、生命交换、酒馆混战等事件。单机打三档AI，或者同屏双人轮流拿手环防偷看，输光筹码可免费重置。",
+    "preview": [
+      "media/屏幕截图 2026-12-31 182250.png",
+      "media/屏幕截图 2026-12-31 182221.png",
+      "media/屏幕截图 2026-12-31 182422.png",
+      "media/屏幕截图 2026-12-31 182500.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/暗黑轮盘酒馆-应用宣传图.png",
+    "author": [
+      {
+        "name": "qw1314",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "获取激活码",
+      "url": "https://feb.kealnb.cc",
+      "icon": "globe"
+    }
+  ],
+  "downloads": {
+    "xmb9p": {
+      "version": "1.0",
+      "file_name": "downloads/暗黑轮盘酒馆-方屏款.rpk",
+      "versionCode": 1
+    },
+    "xmb10p": {
+      "version": "1.0",
+      "file_name": "downloads/暗黑轮盘酒馆-方屏款.rpk",
+      "versionCode": 1
+    },
+    "xmb11": {
+      "version": "1.0",
+      "file_name": "downloads/暗黑轮盘酒馆-胶囊屏款.rpk",
+      "versionCode": 1
+    },
+    "xmb9": {
+      "version": "1.0",
+      "file_name": "downloads/暗黑轮盘酒馆-胶囊屏款.rpk",
+      "versionCode": 1
+    },
+    "xmb10": {
+      "version": "1.0",
+      "file_name": "downloads/暗黑轮盘酒馆-胶囊屏款.rpk",
+      "versionCode": 1
+    },
+    "xmb10nfc": {
+      "version": "1.0",
+      "file_name": "downloads/暗黑轮盘酒馆-胶囊屏款.rpk",
+      "versionCode": 1
+    },
+    "xmrw5": {
+      "version": "1.0",
+      "file_name": "downloads/暗黑轮盘酒馆-方屏款.rpk",
+      "versionCode": 1
+    },
+    "xmrw6": {
+      "version": "1.0",
+      "file_name": "downloads/暗黑轮盘酒馆-方屏款.rpk",
+      "versionCode": 1
+    },
+    "xmb11nfc": {
+      "version": "1.0",
+      "file_name": "downloads/暗黑轮盘酒馆-胶囊屏款.rpk",
+      "versionCode": 1
+    }
+  },
+  "ext": {}
+}
